@@ -3,13 +3,23 @@
 ## Inicio
 - Shows the multiple choices
 - Filters for the map
-- Interés
-- Comida
-- Artesanías
+- **Interés**
+- **Comida**
+- **Artesanías**
 - Buscar [*prueba hotel, estacionamiento...*]
 
 ## Mapa
+- Mapa Google Maps
+- Search Bar
+- On click place -> display card with Details
 
+## Details screen
+- Title
+- Feature Image
+- Photos
+- Description
+- Guide me
+- Places nearby
 
 ## Eventos
 - Cards with image and description. Date and Hour. 
@@ -17,4 +27,4 @@
 
 ## Rutas
 - Cards with image and description
-- On touch display Ruta on Mapa
+- On touch display **Ruta**
